@@ -1,0 +1,616 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\auth\\loggedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\auth\\loggedattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\itinerarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\itinerarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\tripcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|c:\\users\\user\\.net\\finalproject\\travelplannerapi\\travelplannerapi\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\activitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\services\\itineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\services\\itineraryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\services\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\services\\activityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\services\\tripservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\tables\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\tables\\trip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\dtos\\tripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\dtos\\tripdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\repos\\activityrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\activityrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\repos\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\repos\\triprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\triprepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\repos\\itineraryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\itineraryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\tables\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\tables\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\tables\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\tables\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\tables\\itinerary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\tables\\itinerary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\tables\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\tables\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|BIL||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\travelplannerapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A3CD02EC-DF34-4284-AEDD-FF17ED379DFD}|TravelPlannerAPI\\TravelPlannerAPI.csproj|solutionrelative:travelplannerapi\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\migrations\\202510081845511_token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510081845511_token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\dtos\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\dtos\\activitydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\bil\\dtos\\itinerarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90D5260E-708F-476B-A8A6-299B119332A4}|BIL\\BIL.csproj|solutionrelative:bil\\dtos\\itinerarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\dal\\migrations\\202510081512499_act.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93A66314-51B2-4D7F-B6C8-0AC9DF98869B}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510081512499_act.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 24,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ActivityController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\ActivityController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\ActivityController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\ActivityController.cs*",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\ActivityController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:44:08.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\DemoController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:36:13.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T23:36:10.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:56:55.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuth.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Interfaces\\IAuth.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IAuth.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Interfaces\\IAuth.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:53:02.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ItineraryRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\ItineraryRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ItineraryRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\ItineraryRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ItineraryRepo.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:43:51.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ActivityRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\ActivityRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ActivityRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\ActivityRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ActivityRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:42:03.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Activity.cs",
+              "RelativeDocumentMoniker": "DAL\\Tables\\Activity.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Activity.cs",
+              "RelativeToolTip": "DAL\\Tables\\Activity.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:36:28.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Itinerary.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Itinerary.cs",
+              "RelativeDocumentMoniker": "DAL\\Tables\\Itinerary.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Itinerary.cs",
+              "RelativeToolTip": "DAL\\Tables\\Itinerary.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:36:05.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Trip.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Trip.cs",
+              "RelativeDocumentMoniker": "DAL\\Tables\\Trip.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Trip.cs",
+              "RelativeToolTip": "DAL\\Tables\\Trip.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:29:29.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TripRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\TripRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\TripRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\TripRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\TripRepo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:17:52.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\UserRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\UserRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserRepo.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T19:04:16.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:54:42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\Tables\\User.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\User.cs",
+              "RelativeToolTip": "DAL\\Tables\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T18:38:19.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Web.config",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Web.config",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Web.config",
+              "RelativeToolTip": "TravelPlannerAPI\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-08T19:40:30.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "202510081845511_token.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Migrations\\202510081845511_token.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510081845511_token.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Migrations\\202510081845511_token.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510081845511_token.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:45:56.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwB8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:31:10.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoggedAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Auth\\LoggedAttribute.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Auth\\LoggedAttribute.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Auth\\LoggedAttribute.cs*",
+              "RelativeToolTip": "TravelPlannerAPI\\Auth\\LoggedAttribute.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:29:08.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BIL\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\AuthService.cs",
+              "RelativeToolTip": "BIL\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:25:55.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TokenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\TokenDTO.cs",
+              "RelativeDocumentMoniker": "BIL\\DTOs\\TokenDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\TokenDTO.cs",
+              "RelativeToolTip": "BIL\\DTOs\\TokenDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:24:29.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TokenRepo.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\TokenRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\TokenRepo.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Repos\\TokenRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\TokenRepo.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:23:43.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Token.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Token.cs",
+              "RelativeDocumentMoniker": "DAL\\Tables\\Token.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Tables\\Token.cs",
+              "RelativeToolTip": "DAL\\Tables\\Token.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:21:34.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TripService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\TripService.cs",
+              "RelativeDocumentMoniker": "BIL\\Services\\TripService.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\TripService.cs",
+              "RelativeToolTip": "BIL\\Services\\TripService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAowDgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T17:43:30.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BIL\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\UserService.cs",
+              "RelativeToolTip": "BIL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T17:42:19.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\packages.config",
+              "RelativeDocumentMoniker": "BIL\\packages.config",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\packages.config",
+              "RelativeToolTip": "BIL\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-08T16:51:15.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BIL",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\BIL.csproj",
+              "RelativeDocumentMoniker": "BIL\\BIL.csproj",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\BIL.csproj",
+              "RelativeToolTip": "BIL\\BIL.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-08T16:51:03.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ItineraryService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\ItineraryService.cs",
+              "RelativeDocumentMoniker": "BIL\\Services\\ItineraryService.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\ItineraryService.cs",
+              "RelativeToolTip": "BIL\\Services\\ItineraryService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAkwEQAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:33:37.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItineraryController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\ItineraryController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\ItineraryController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\ItineraryController.cs*",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\ItineraryController.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:31:27.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TripController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\TripController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\TripController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\TripController.cs",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\TripController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:29:01.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "TravelPlannerAPI\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\TravelPlannerAPI\\Controllers\\UserController.cs",
+              "RelativeToolTip": "TravelPlannerAPI\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwC4AAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:25:06.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ActivityDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\ActivityDTO.cs",
+              "RelativeDocumentMoniker": "BIL\\DTOs\\ActivityDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\ActivityDTO.cs",
+              "RelativeToolTip": "BIL\\DTOs\\ActivityDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:19:46.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ItineraryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\ItineraryDTO.cs",
+              "RelativeDocumentMoniker": "BIL\\DTOs\\ItineraryDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\ItineraryDTO.cs",
+              "RelativeToolTip": "BIL\\DTOs\\ItineraryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:19:41.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TripDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\TripDTO.cs",
+              "RelativeDocumentMoniker": "BIL\\DTOs\\TripDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\TripDTO.cs",
+              "RelativeToolTip": "BIL\\DTOs\\TripDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:19:36.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "BIL\\DTOs\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "BIL\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:18:54.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "202510081512499_act.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Migrations\\202510081512499_act.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510081512499_act.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\DAL\\Migrations\\202510081512499_act.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510081512499_act.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:12:54.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ActivityService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\ActivityService.cs",
+              "RelativeDocumentMoniker": "BIL\\Services\\ActivityService.cs",
+              "ToolTip": "C:\\Users\\USER\\.net\\FinalProject\\TravelPlannerAPI\\BIL\\Services\\ActivityService.cs",
+              "RelativeToolTip": "BIL\\Services\\ActivityService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwDgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T15:11:12.601Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

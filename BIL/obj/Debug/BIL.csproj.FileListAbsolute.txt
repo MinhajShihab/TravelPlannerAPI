@@ -1,0 +1,14 @@
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\BIL.dll
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\BIL.pdb
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\AutoMapper.dll
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\DAL.dll
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\EntityFramework.dll
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\DAL.pdb
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\DAL.dll.config
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\AutoMapper.xml
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\bin\Debug\EntityFramework.xml
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\obj\Debug\BIL.csproj.AssemblyReference.cache
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\obj\Debug\BIL.csproj.CoreCompileInputs.cache
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\obj\Debug\BIL.csproj.Up2Date
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\obj\Debug\BIL.dll
+C:\Users\USER\.net\FinalProject\TravelPlannerAPI\BIL\obj\Debug\BIL.pdb
